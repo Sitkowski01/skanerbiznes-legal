@@ -22,7 +22,7 @@
     </header>
 
     <h1>Polityka prywatności</h1>
-    <span class="meta">Ostatnia aktualizacja: 11 sierpnia 2026</span>
+    <span class="meta">Ostatnia aktualizacja: 23 sierpnia 2026</span>
 
     <p class="lead">
       Niniejszy dokument opisuje, jakie dane osobowe zbieramy, w jakich celach je przetwarzamy,
@@ -83,7 +83,15 @@
       <ul class="simple">
         <li>Anonimowy identyfikator urządzenia (Firebase) — używany do uwierzytelniania sesji.</li>
         <li>Metadane logowania (data, godzina) — gromadzone przez dostawcę uwierzytelniania.</li>
+        <li><strong>Raporty awarii</strong> (Firebase Crashlytics): moment i miejsce awarii aplikacji, model urządzenia, wersja systemu i wersja aplikacji, identyfikator instalacji oraz identyfikator Twojego konta. Zbierane po to, żeby dało się naprawić błąd, który u Ciebie wystąpił.</li>
+        <li><strong>Statystyki korzystania z aplikacji</strong> (Firebase Analytics): otwierane ekrany oraz wykonywane akcje (skan, obejrzenie reklamy, zakup) wraz z ich wynikiem i czasem trwania, identyfikator instalacji oraz identyfikator Twojego konta. <strong>Zbierane wyłącznie za Twoją zgodą</strong> — patrz pkt 4.1.</li>
       </ul>
+      <p>
+        Poza danymi reklamowymi opisanymi w pkt 2.6 <strong>nie zbieramy Twojej lokalizacji</strong>,
+        listy kontaktów ani historii przeglądania poza aplikacją. Statystyki opisują to, co dzieje
+        się w tej aplikacji, i nie są łączone z danymi z innych serwisów. Treść analiz, rozmów
+        z AI Asystentem i zdjęcia wykresów <strong>nie trafiają</strong> do statystyk.
+      </p>
 
       <h3>2.5. Treści przekazywane do usług AI</h3>
       <ul class="simple">
@@ -93,7 +101,7 @@
 
       <h3>2.6. Dane związane z reklamami (tylko wersja darmowa)</h3>
       <p>
-        W wersji darmowej możesz dobrowolnie obejrzeć reklamę, aby odblokować dodatkowy skan.
+        Możesz dobrowolnie obejrzeć reklamę, aby zdobyć punkty, którymi płacisz za skany i pozostałe akcje w aplikacji.
         Dopiero wtedy uruchamiany jest moduł reklamowy i przetwarzane są:
       </p>
       <ul class="simple">
@@ -120,6 +128,8 @@
         <li><strong>Bezpieczeństwo i moderacja</strong> (art. 6 ust. 1 lit. f RODO — uzasadniony interes): blokowanie nadużyć, rozpatrywanie zgłoszeń treści, zapobieganie spamowi.</li>
         <li><strong>Rozliczenia subskrypcji</strong> (art. 6 ust. 1 lit. b RODO): obsługa płatności premium realizowana przez Google Play / App Store.</li>
         <li><strong>Wymogi prawne</strong> (art. 6 ust. 1 lit. c RODO): odpowiedź na zapytania organów ścigania, jeżeli prawo tego wymaga.</li>
+        <li><strong>Stabilność aplikacji</strong> (art. 6 ust. 1 lit. f RODO — uzasadniony interes): raporty awarii, żeby wykryć i naprawić błędy powodujące zamykanie się aplikacji. Dane te nie służą reklamie ani profilowaniu.</li>
+        <li><strong>Rozwój i ulepszanie aplikacji</strong> (art. 6 ust. 1 lit. a RODO — zgoda): statystyki korzystania, na podstawie których decydujemy, co poprawić i ile punktów powinny kosztować poszczególne akcje. Zgodę możesz wycofać w każdej chwili (pkt 4.4), bez wpływu na zgodność z prawem przetwarzania sprzed wycofania.</li>
         <li><strong>Reklamy w wersji darmowej</strong> (art. 6 ust. 1 lit. a RODO — zgoda): wyświetlanie reklam i przetwarzanie danych opisanych w pkt 2.6. Zgodę zbieramy przed pierwszą reklamą i możesz ją w każdej chwili wycofać (pkt 4.4). Wycofanie nie wpływa na zgodność z prawem przetwarzania dokonanego wcześniej.</li>
       </ul>
     </div>
@@ -129,7 +139,13 @@
       <p>Aplikacja korzysta z następujących dostawców usług, którym powierzono przetwarzanie wybranych danych:</p>
 
       <h3>4.1. Google Firebase (Google LLC)</h3>
-      <p>Uwierzytelnianie (Authentication) i baza danych (Firestore). Dane przetwarzane na serwerach Google w UE i USA. Polityka prywatności: <a href="https://firebase.google.com/support/privacy" target="_blank">firebase.google.com/support/privacy</a>.</p>
+      <p>Uwierzytelnianie (Authentication), baza danych (Firestore), raporty awarii (Crashlytics) oraz statystyki korzystania (Analytics — wyłącznie za Twoją zgodą). Dane przetwarzane na serwerach Google w UE i USA. Polityka prywatności: <a href="https://firebase.google.com/support/privacy" target="_blank">firebase.google.com/support/privacy</a>.</p>
+      <p>
+        <strong>Zgoda na reklamy nie jest zgodą na statystyki.</strong> To dwa osobne cele
+        i dwie osobne decyzje w oknie zgody. Dopóki nie zgodzisz się na wykorzystanie danych
+        do rozwoju i ulepszania usług, statystyki korzystania nie są zbierane — niezależnie
+        od tego, co wybierzesz w sprawie reklam.
+      </p>
 
       <h3>4.2. Google Gemini API (Google LLC)</h3>
       <p>Analiza obrazów wykresów + generowanie odpowiedzi AI Asystenta. Zdjęcia wysyłane do Gemini nie są wykorzystywane do trenowania modeli (płatny tier API). Polityka prywatności: <a href="https://ai.google.dev/gemini-api/terms" target="_blank">ai.google.dev/gemini-api/terms</a>.</p>
@@ -160,6 +176,14 @@
         Polityka prywatności Google: <a href="https://policies.google.com/technologies/partner-sites" target="_blank">policies.google.com/technologies/partner-sites</a>.
       </p>
 
+      <h3>4.5. RevenueCat, Inc.</h3>
+      <p>
+        Obsługa i weryfikacja stanu subskrypcji Premium. Otrzymuje identyfikator Twojego konta
+        oraz informacje o zakupie przekazane przez sklep. <strong>Nie otrzymuje danych karty
+        płatniczej.</strong> Polityka prywatności:
+        <a href="https://www.revenuecat.com/privacy" target="_blank">revenuecat.com/privacy</a>.
+      </p>
+
       <p style="margin-top: 12px;">
         <strong>Nie sprzedajemy Twoich danych.</strong> Poza przypadkami opisanymi wyżej — w tym
         obsługą reklam w wersji darmowej, która odbywa się wyłącznie za Twoją zgodą — nie
@@ -174,6 +198,9 @@
         <li><strong>Posty i komentarze</strong> — do czasu usunięcia przez autora lub moderację.</li>
         <li><strong>Zgłoszenia (reports)</strong> — przechowywane na potrzeby audytu moderacji do 12 miesięcy od rozpatrzenia.</li>
         <li><strong>Dane lokalne na urządzeniu</strong> — usuwane wraz z odinstalowaniem aplikacji lub czyszczeniem danych w ustawieniach.</li>
+        <li><strong>Zdarzenia o korzystaniu z aplikacji</strong> (statystyki po stronie naszego serwera) — 90 dni, po czym są usuwane automatycznie. Usuwamy je natychmiast razem z kontem, gdy poprosisz o jego usunięcie.</li>
+        <li><strong>Historia zmian salda punktów</strong> — 12 miesięcy; usuwana razem z kontem.</li>
+        <li><strong>Raporty awarii i statystyki w Firebase</strong> — zgodnie z okresami retencji Google: raporty awarii do 90 dni, statystyki do 14 miesięcy.</li>
         <li><strong>Decyzja o zgodzie na reklamy</strong> — zapisywana w pamięci urządzenia pod kluczami z przedrostkiem <code>IABTCF_</code> i unieważniana po 390 dniach. Zmiana wyboru nadpisuje poprzedni zapis. Usunięcie danych aplikacji kasuje decyzję, a okno zgody pojawi się ponownie.</li>
       </ul>
     </div>
