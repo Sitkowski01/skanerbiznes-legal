@@ -1,4 +1,4 @@
-# Chart Scanner AI — strona z dokumentami prawnymi
+# Sonar — strona z dokumentami prawnymi
 
 Statyczne pliki HTML do hostowania na **GitHub Pages**. Zawiera politykę prywatności
 i regulamin wymagane przez Google Play / App Store.
