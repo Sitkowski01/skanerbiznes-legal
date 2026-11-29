@@ -22,7 +22,7 @@
     </header>
 
     <h1>Polityka prywatności</h1>
-    <span class="meta">Ostatnia aktualizacja: 28 listopada 2026</span>
+    <span class="meta">Ostatnia aktualizacja: 29 listopada 2026</span>
 
     <p class="lead">
       Niniejszy dokument opisuje, jakie dane osobowe zbieramy, w jakich celach je przetwarzamy,
@@ -76,7 +76,8 @@
       <ul class="simple">
         <li><strong>Na urządzeniu:</strong> zdjęcia wykresów, watchlista, statystyki, status subskrypcji Pro (lokalne flagi).</li>
         <li><strong>Przy koncie (Firestore):</strong> dziennik transakcji (Tracker Pozycji) — dla każdego konta; tekst historii analiz, bez zdjęć — w planie Pro, do 200 ostatnich analiz.</li>
-        <li><strong>Postępy w aplikacji:</strong> poziom, doświadczenie, Byki (punkty za aktywność do przyszłego sklepu z wyglądem, bez wartości pieniężnej), cele tygodnia, osiągnięcia oraz dni, w których korzystasz z aplikacji.</li>
+        <li><strong>Postępy w aplikacji:</strong> poziom, doświadczenie, Byki (punkty za aktywność do sklepu z wyglądem, bez wartości pieniężnej), kupione i założone elementy wyglądu oraz rejestr zakupów za Byki, cele tygodnia, osiągnięcia oraz dni, w których korzystasz z aplikacji.</li>
+        <li><strong>Podpis na karcie analizy:</strong> jest domyślnie wyłączony. Jeśli włączysz podpis na karcie analizy, na udostępnianej przez Ciebie grafice znajdzie się Twoja nazwa, znak (albo inicjały) i tytuł — bez zdjęcia profilowego.</li>
         <li><strong>Zapisane raporty spółek:</strong> lista raportów, które zapiszesz, wraz z ich kopią.</li>
       </ul>
 
@@ -98,7 +99,7 @@
       <ul class="simple">
         <li>Zdjęcia wykresów wybierane do skanowania — przesyłane do Google Gemini API w celu analizy.</li>
         <li>Wiadomości w AI Asystencie — przesyłane do Google Gemini API w celu wygenerowania odpowiedzi.</li>
-        <li>Treść publicznych raportów spółek — przesyłana przez nasz serwer do OpenAI w celu przygotowania krótkiego podsumowania. Nie zawiera żadnych Twoich danych (pkt 4.7).</li>
+        <li>Treść publicznych raportów i materiałów wynikowych opublikowanych przez spółki — przesyłana przez nasz serwer do OpenAI w celu przygotowania krótkiego podsumowania. Nie zawiera żadnych Twoich danych (pkt 4.7).</li>
       </ul>
 
       <h3>2.6. Dane związane z reklamami (tylko wersja darmowa)</h3>
@@ -186,17 +187,25 @@
         <a href="https://www.revenuecat.com/privacy" target="_blank">revenuecat.com/privacy</a>.
       </p>
 
-      <h3>4.6. Komunikaty spółek (stockwatch.pl, gpw.pl, knf.gov.pl)</h3>
+      <h3>4.6. Komunikaty i dane o spółkach (stockwatch.pl, gpw.pl, gpwbenchmark.pl, knf.gov.pl, uokik.gov.pl, strony relacji inwestorskich spółek)</h3>
       <p>
         Listy i treść komunikatów ESPI/EBI oraz komunikatów Komisji Nadzoru Finansowego pobiera nasz
         serwer — nie przekazujemy tam żadnych Twoich danych. Przycisk „Oryginał” otwiera źródło
         w przeglądarce, gdzie obowiązuje polityka prywatności danego serwisu.
       </p>
+      <p>
+        Dotyczy to także rejestru krótkiej sprzedaży KNF, uchwał i komunikatów GPW (w tym
+        o zawieszeniu i wykluczeniu z obrotu), informacji UOKiK o koncentracjach i aktualności z jego
+        strony oraz materiałów wynikowych publikowanych przez spółki. Rejestr krótkiej sprzedaży zawiera
+        nazwy podmiotów posiadających pozycje; pokazujemy je w brzmieniu z rejestru KNF, a nazw osób
+        fizycznych nie zapisujemy ani nie wyświetlamy.
+      </p>
 
       <h3>4.7. OpenAI (API)</h3>
       <p>
-        Krótkie podsumowania publicznych raportów spółek. Do OpenAI trafia wyłącznie treść raportu
-        opublikowanego przez spółkę — <strong>żadne Twoje dane ani identyfikator konta</strong>.
+        Krótkie podsumowania publicznych raportów i materiałów wynikowych opublikowanych przez spółki.
+        Do OpenAI trafia wyłącznie treść dokumentu opublikowanego przez spółkę —
+        <strong>żadne Twoje dane ani identyfikator konta</strong>.
         Dane przesłane przez API nie służą trenowaniu modeli. Polityka prywatności:
         <a href="https://openai.com/policies/privacy-policy" target="_blank">openai.com/policies/privacy-policy</a>.
       </p>
@@ -215,10 +224,10 @@
         <li><strong>Posty i komentarze</strong> — do czasu usunięcia przez autora lub moderację.</li>
         <li><strong>Zgłoszenia (reports)</strong> — przechowywane na potrzeby audytu moderacji do 12 miesięcy od rozpatrzenia.</li>
         <li><strong>Dane lokalne na urządzeniu</strong> — usuwane wraz z odinstalowaniem aplikacji lub czyszczeniem danych w ustawieniach.</li>
-        <li><strong>Zdarzenia o korzystaniu z aplikacji</strong> (statystyki po stronie naszego serwera) — 90 dni, po czym są usuwane automatycznie. Usuwamy je natychmiast razem z kontem, gdy poprosisz o jego usunięcie.</li>
+        <li><strong>Zdarzenia o korzystaniu z aplikacji</strong> (statystyki po stronie naszego serwera, np. wykonane płatne akcje, obejrzane reklamy, zakupy punktów i zakupy w sklepie z wyglądem) — 90 dni, po czym są usuwane automatycznie. Usuwamy je natychmiast razem z kontem, gdy poprosisz o jego usunięcie.</li>
         <li><strong>Historia zmian salda punktów</strong> — 12 miesięcy; usuwana razem z kontem.</li>
         <li><strong>Historia analiz przy koncie (Pro)</strong> — do 200 ostatnich analiz; usuwana 60 dni po wygaśnięciu planu Pro oraz razem z kontem.</li>
-        <li><strong>Postępy, Byki i zapisane raporty</strong> — do usunięcia konta. Zapisany raport usuniesz w każdej chwili.</li>
+        <li><strong>Postępy, Byki, kupione elementy wyglądu, rejestr zakupów za Byki i zapisane raporty</strong> — do usunięcia konta. Zapisany raport usuniesz w każdej chwili.</li>
         <li><strong>Dzienne liczniki podsumowań AI</strong> — tylko na bieżący dzień; usuwane razem z kontem.</li>
         <li><strong>Raporty awarii i statystyki w Firebase</strong> — zgodnie z okresami retencji Google: raporty awarii do 90 dni, statystyki do 14 miesięcy.</li>
         <li><strong>Decyzja o zgodzie na reklamy</strong> — zapisywana w pamięci urządzenia pod kluczami z przedrostkiem <code>IABTCF_</code> i unieważniana po 390 dniach. Zmiana wyboru nadpisuje poprzedni zapis. Usunięcie danych aplikacji kasuje decyzję, a okno zgody pojawi się ponownie.</li>
