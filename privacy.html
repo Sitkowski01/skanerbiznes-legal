@@ -97,7 +97,7 @@
 
       <h3>2.5. Treści przekazywane do usług AI</h3>
       <ul class="simple">
-        <li>Zdjęcia wykresów wybierane do skanowania — przesyłane do Google Gemini API w celu analizy.</li>
+        <li>Zdjęcia wykresów wybierane do skanowania — przesyłane przez nasz serwer do OpenAI w celu analizy (pkt 4.7), a gdy ta usługa jest niedostępna — do Google Gemini API. Bez Twojego e-maila, nazwy ani identyfikatora konta.</li>
         <li>Wiadomości w AI Asystencie — przesyłane do Google Gemini API w celu wygenerowania odpowiedzi.</li>
         <li>Treść publicznych raportów i materiałów wynikowych opublikowanych przez spółki — przesyłana przez nasz serwer do OpenAI w celu przygotowania krótkiego podsumowania. Nie zawiera żadnych Twoich danych (pkt 4.7).</li>
       </ul>
@@ -203,10 +203,11 @@
 
       <h3>4.7. OpenAI (API)</h3>
       <p>
-        Krótkie podsumowania publicznych raportów i materiałów wynikowych opublikowanych przez spółki.
-        Do OpenAI trafia wyłącznie treść dokumentu opublikowanego przez spółkę —
-        <strong>żadne Twoje dane ani identyfikator konta</strong>.
-        Dane przesłane przez API nie służą trenowaniu modeli. Polityka prywatności:
+        Analiza zdjęć wykresów wybranych do skanowania oraz krótkie podsumowania publicznych raportów
+        i materiałów wynikowych opublikowanych przez spółki. Do OpenAI trafia zdjęcie wykresu z opisem
+        zadania albo treść dokumentu spółki — <strong>bez Twojego e-maila, nazwy ani identyfikatora
+        konta</strong>. Odpowiedzi nie są przechowywane przez OpenAI na potrzeby dalszych rozmów, a dane
+        przesłane przez API nie służą trenowaniu modeli. Polityka prywatności:
         <a href="https://openai.com/policies/privacy-policy" target="_blank">openai.com/policies/privacy-policy</a>.
       </p>
 
