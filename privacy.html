@@ -22,7 +22,7 @@
     </header>
 
     <h1>Polityka prywatności</h1>
-    <span class="meta">Ostatnia aktualizacja: 29 listopada 2026</span>
+    <span class="meta">Ostatnia aktualizacja: 9 grudnia 2026 (wersja 1.9)</span>
 
     <p class="lead">
       Niniejszy dokument opisuje, jakie dane osobowe zbieramy, w jakich celach je przetwarzamy,
@@ -74,8 +74,9 @@
 
       <h3>2.3. Dane na urządzeniu i dane zapisywane przy koncie</h3>
       <ul class="simple">
-        <li><strong>Na urządzeniu:</strong> zdjęcia wykresów, watchlista, statystyki, status subskrypcji Pro (lokalne flagi).</li>
-        <li><strong>Przy koncie (Firestore):</strong> dziennik transakcji (Tracker Pozycji) — dla każdego konta; tekst historii analiz, bez zdjęć — w planie Pro, do 200 ostatnich analiz.</li>
+        <li><strong>Na urządzeniu:</strong> zdjęcia wykresów, ulubione analizy, statystyki, status subskrypcji Pro (lokalne flagi), informacja, które raporty spółek już otwierałeś.</li>
+        <li><strong>Przy koncie (Firestore):</strong> Portfel — transakcje kupna, sprzedaży i dywidendy, które sam wpisujesz (spółka lub fundusz, liczba sztuk, cena, data, prowizja, powiązanie z analizą), a dla walorów spoza GPW także nazwa, symbol i waluta, które podasz, oraz bieżące kursy tych walorów wpisane przez Ciebie; spółki, które obserwujesz, i alerty kursu, które ustawisz (spółka, próg i kierunek); pozycje CFD zapisane w aplikacji przed wycofaniem CFD (dawny dziennik transakcji, tylko do wglądu); prognozy z Twoich analiz akcji i ETF (kierunek, poziomy, termin i wynik sprawdzenia na kursach GPW), z których liczymy skuteczność (statusy prognoz ze wszystkich kont sumujemy też w anonimową statystykę skuteczności Sonara — same liczby, bez danych żadnego konta; konta testowe odsiewamy po adresie e-mail); tekst historii analiz, bez zdjęć — w planie Pro, do 200 ostatnich analiz.</li>
+        <li><strong>Powiadomienia</strong> — tylko jeśli je włączysz: token powiadomień urządzenia (Firebase Cloud Messaging), system (Android lub iOS), wersja aplikacji i ustawienia powiadomień (o raportach, o prognozach i o alertach kursu). Na tej podstawie wysyłamy powiadomienia o nowych raportach spółek z Twojego Portfela i o rozstrzygniętych prognozach z Twoich analiz oraz o spełnionych alertach kursu.</li>
         <li><strong>Postępy w aplikacji:</strong> poziom, doświadczenie, Byki (punkty za aktywność do sklepu z wyglądem, bez wartości pieniężnej), kupione i założone elementy wyglądu oraz rejestr zakupów za Byki, cele tygodnia, osiągnięcia oraz dni, w których korzystasz z aplikacji.</li>
         <li><strong>Podpis na karcie analizy:</strong> jest domyślnie wyłączony. Jeśli włączysz podpis na karcie analizy, na udostępnianej przez Ciebie grafice znajdzie się Twoja nazwa, znak (albo inicjały) i tytuł — bez zdjęcia profilowego.</li>
         <li><strong>Zapisane raporty spółek:</strong> lista raportów, które zapiszesz, wraz z ich kopią.</li>
@@ -127,8 +128,8 @@
     <div class="section" id="cele">
       <h2>3. Cele i podstawy prawne przetwarzania</h2>
       <ul class="simple">
-        <li><strong>Świadczenie usługi</strong> (art. 6 ust. 1 lit. b RODO — wykonanie umowy): logowanie, generowanie analiz AI, publikacja postów, komentarze, reakcje, postępy i osiągnięcia, zapisane raporty.</li>
-        <li><strong>Bezpieczeństwo i moderacja</strong> (art. 6 ust. 1 lit. f RODO — uzasadniony interes): blokowanie nadużyć, rozpatrywanie zgłoszeń treści, zapobieganie spamowi.</li>
+        <li><strong>Świadczenie usługi</strong> (art. 6 ust. 1 lit. b RODO — wykonanie umowy): logowanie, generowanie analiz AI, Portfel, sprawdzanie skuteczności prognoz, powiadomienia o raportach (po ich włączeniu), publikacja postów, komentarze, reakcje, postępy i osiągnięcia, zapisane raporty.</li>
+        <li><strong>Bezpieczeństwo i moderacja</strong> (art. 6 ust. 1 lit. f RODO — uzasadniony interes): blokowanie nadużyć, rozpatrywanie zgłoszeń (o nowym zgłoszeniu moderator dostaje powiadomienie z powodem zgłoszenia, bez danych zgłaszającego) treści, zapobieganie spamowi.</li>
         <li><strong>Rozliczenia subskrypcji</strong> (art. 6 ust. 1 lit. b RODO): obsługa płatności planu Pro i paczek punktów realizowana przez Google Play / App Store.</li>
         <li><strong>Wymogi prawne</strong> (art. 6 ust. 1 lit. c RODO): odpowiedź na zapytania organów ścigania, jeżeli prawo tego wymaga.</li>
         <li><strong>Stabilność aplikacji</strong> (art. 6 ust. 1 lit. f RODO — uzasadniony interes): raporty awarii, żeby wykryć i naprawić błędy powodujące zamykanie się aplikacji. Dane te nie służą reklamie ani profilowaniu.</li>
@@ -142,7 +143,7 @@
       <p>Aplikacja korzysta z następujących dostawców usług, którym powierzono przetwarzanie wybranych danych:</p>
 
       <h3>4.1. Google Firebase (Google LLC)</h3>
-      <p>Uwierzytelnianie (Authentication), baza danych (Firestore), raporty awarii (Crashlytics) oraz statystyki korzystania (Analytics — wyłącznie za Twoją zgodą). Dane przetwarzane na serwerach Google w UE i USA. Polityka prywatności: <a href="https://firebase.google.com/support/privacy" target="_blank">firebase.google.com/support/privacy</a>.</p>
+      <p>Uwierzytelnianie (Authentication), baza danych (Firestore), powiadomienia (Cloud Messaging — tylko po ich włączeniu), raporty awarii (Crashlytics) oraz statystyki korzystania (Analytics — wyłącznie za Twoją zgodą). Dane przetwarzane na serwerach Google w UE i USA. Polityka prywatności: <a href="https://firebase.google.com/support/privacy" target="_blank">firebase.google.com/support/privacy</a>.</p>
       <p>
         <strong>Zgoda na reklamy nie jest zgodą na statystyki.</strong> To dwa osobne cele
         i dwie osobne decyzje w oknie zgody. Dopóki nie zgodzisz się na wykorzystanie danych
@@ -200,6 +201,11 @@
         nazwy podmiotów posiadających pozycje; pokazujemy je w brzmieniu z rejestru KNF, a nazw osób
         fizycznych nie zapisujemy ani nie wyświetlamy.
       </p>
+      <p>
+        Kursy z sesji GPW (zamknięcie, najwyższy i najniższy kurs) pobiera nasz serwer z gpw.pl raz
+        po sesji — bez żadnych Twoich danych. Wartość i wynik Portfela liczymy z tych kursów
+        i z transakcji, które wpisałeś. Kursy zamknięcia każdej sesji zapisujemy też jako historię (bez żadnych danych użytkowników), żeby pokazać wartość Portfela w kolejnych dniach. Średnie kursy walut (USD, EUR) pobiera nasz serwer raz dziennie z publicznego API Narodowego Banku Polskiego (api.nbp.pl) — również bez Twoich danych.
+      </p>
 
       <h3>4.7. OpenAI (API)</h3>
       <p>
@@ -229,6 +235,8 @@
         <li><strong>Historia zmian salda punktów</strong> — 12 miesięcy; usuwana razem z kontem.</li>
         <li><strong>Historia analiz przy koncie (Pro)</strong> — do 200 ostatnich analiz; usuwana 60 dni po wygaśnięciu planu Pro oraz razem z kontem.</li>
         <li><strong>Postępy, Byki, kupione elementy wyglądu, rejestr zakupów za Byki i zapisane raporty</strong> — do usunięcia konta. Zapisany raport usuniesz w każdej chwili.</li>
+        <li><strong>Portfel (z kursami walorów spoza GPW wpisanymi przez Ciebie), obserwowane spółki, alerty kursu, pozycje CFD i prognozy</strong> — do usunięcia konta. Każdą transakcję i pozycję usuniesz w każdej chwili.</li>
+        <li><strong>Token powiadomień</strong> — do wyłączenia powiadomień, wylogowania albo usunięcia konta. Zapis wysłanych powiadomień i ich limitów po stronie serwera — do 7 dni, bez treści powiadomień.</li>
         <li><strong>Dzienne liczniki podsumowań AI</strong> — tylko na bieżący dzień; usuwane razem z kontem.</li>
         <li><strong>Raporty awarii i statystyki w Firebase</strong> — zgodnie z okresami retencji Google: raporty awarii do 90 dni, statystyki do 14 miesięcy.</li>
         <li><strong>Decyzja o zgodzie na reklamy</strong> — zapisywana w pamięci urządzenia pod kluczami z przedrostkiem <code>IABTCF_</code> i unieważniana po 390 dniach. Zmiana wyboru nadpisuje poprzedni zapis. Usunięcie danych aplikacji kasuje decyzję, a okno zgody pojawi się ponownie.</li>

@@ -22,7 +22,7 @@
     </header>
 
     <h1>Regulamin</h1>
-    <span class="meta">Ostatnia aktualizacja: 30 listopada 2026</span>
+    <span class="meta">Ostatnia aktualizacja: 9 grudnia 2026 (wersja 1.9)</span>
 
     <div class="warn">
       <h3>Ważne ostrzeżenie</h3>
@@ -54,10 +54,12 @@
     <div class="section" id="charakter">
       <h2>1. Charakter aplikacji</h2>
       <p>
-        Sonar to mobilne narzędzie wykorzystujące sztuczną inteligencję (Google Gemini)
-        do rozpoznawania wzorców na zdjęciach wykresów cenowych. Aplikacja umożliwia także publikowanie
-        analiz w społeczności użytkowników, prowadzenie dziennika transakcji, konsultacje z asystentem AI
-        oraz przeglądanie komunikatów spółek giełdowych (ESPI/EBI).
+        Sonar to mobilne narzędzie wykorzystujące sztuczną inteligencję (OpenAI i Google Gemini)
+        do rozpoznawania wzorców na zdjęciach wykresów cenowych akcji i funduszy ETF notowanych na GPW.
+        Wykresów kryptowalut, walut, surowców, indeksów zagranicznych ani kontraktów CFD aplikacja nie analizuje.
+        Aplikacja umożliwia także prowadzenie
+        Portfela akcji i funduszy ETF z GPW, publikowanie analiz w społeczności użytkowników, konsultacje
+        z asystentem AI oraz przeglądanie komunikatów spółek giełdowych (ESPI/EBI), także w formie powiadomień.
       </p>
       <p>
         Komunikaty spółek pokazujemy na podstawie publicznie dostępnych serwisów zewnętrznych (obecnie
@@ -71,6 +73,23 @@
         wynikowe publikowane przez spółki na ich stronach relacji inwestorskich. Dane urzędów
         i giełdy pokazujemy z podaniem źródła i daty pobrania, bez gwarancji kompletności —
         wiążąca jest treść u źródła.
+      </p>
+      <p>
+        <strong>Portfel</strong> liczy wartość i wynik z transakcji, które sam wpisujesz, oraz z kursów
+        z zamknięcia sesji GPW pobieranych raz po sesji. Kursy nie są notowaniami w czasie rzeczywistym,
+        mogą być opóźnione albo niepełne i nie zastępują wyciągu z rachunku maklerskiego. Portfel nie
+        uwzględnia podatków, a dywidendy tylko te, które sam wpiszesz. Portfel pokazuje też historię swojej wartości na koniec kolejnych sesji, policzoną z tych samych kursów. Do Portfela możesz dopisać walor spoza GPW: jego bieżący kurs wpisujesz sam, a wartość w złotych przeliczamy po średnim kursie NBP (tabela A) — taki kurs nie jest notowaniem rynkowym i jest tak aktualny, jak go wpiszesz.
+      </p>
+      <p>
+        <strong>Skuteczność Sonara</strong> to automatyczne sprawdzenie, czy kurs GPW osiągnął poziomy
+        z wcześniejszych analiz przed upływem ich terminu. Liczymy tylko prognozy, których poziomy dało się
+        porównać z kursem GPW w chwili analizy. To zapis przeszłych wyników, a nie zapowiedź przyszłych —
+        także wysoka skuteczność nie oznacza, że kolejna analiza się sprawdzi.
+      </p>
+      <p>
+        <strong>Powiadomienia</strong> o raportach spółek z Portfela włączasz i wyłączasz w Ustawieniach.
+        Mogą przyjść z opóźnieniem albo wcale (np. przy braku sieci lub ograniczeniach systemu) — nie są
+        gwarantowanym kanałem informacji.
       </p>
     </div>
 
@@ -86,7 +105,7 @@
         Aplikacja opisuje, co widać na wykresie i w publicznie dostępnych danych: scenariusze, ceny, od których dany scenariusz obowiązuje albo przestaje obowiązywać, zasięg ruchu i prawdopodobieństwa oszacowane przez model. Nie wskazuje, czy i kiedy kupić lub sprzedać jakikolwiek instrument, nie ocenia, czy dana decyzja jest dla Ciebie odpowiednia, i nie bierze pod uwagę Twojej sytuacji finansowej. Kalkulatory liczą wyłącznie na liczbach, które sam wpisujesz lub zatwierdzasz.
       </p>
       <p>
-        Dotyczy to również <strong>zestawień spółek</strong> w sekcji „Warto zobaczyć". Powstają one
+        Dotyczy to również <strong>zestawień spółek</strong> w sekcji „Zestawienia". Powstają one
         automatycznie, przez porównanie publicznie dostępnych wskaźników według jednego, podanego przy
         każdym zestawieniu kryterium. Kolejność na liście oznacza wyłącznie wynik tego porównania —
         nie jest oceną spółki ani sugestią jakiejkolwiek decyzji. Wskaźniki opisują przeszłość
@@ -242,7 +261,7 @@
         Subskrypcja Pro daje odnawianą co miesiąc pulę punktów oraz dostęp do publikowania
         i komentowania w społeczności. Niewykorzystana pula miesięczna nie przechodzi na kolejny okres
         rozliczeniowy; punkty zdobyte za obejrzenie reklam nie wygasają. Jeśli wykonanie płatnej akcji
-        nie powiedzie się z przyczyn technicznych, pobrane punkty wracają na saldo automatycznie.
+        nie powiedzie się z przyczyn technicznych, pobrane punkty wracają na saldo automatycznie. Gdy na zdjęciu jest wykres instrumentu, którego aplikacja nie analizuje (np. kryptowaluty), zamiast analizy pokazujemy komunikat, a punkty za taki skan wracają na saldo najwyżej dwa razy na dobę na konto — za kolejne takie skany tego dnia punkty nie wracają.
       </p>
       <p>
         Płatności (subskrypcję i paczki punktów) obsługuje Google Play (Android) lub App Store (iOS)
